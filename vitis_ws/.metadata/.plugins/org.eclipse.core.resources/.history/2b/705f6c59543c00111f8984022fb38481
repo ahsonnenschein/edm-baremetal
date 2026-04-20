@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="edm_server" location="/home/sonnensn/edm-baremetal/vitis_ws/edm_server" platform="/home/sonnensn/edm-baremetal/vitis_ws/edm_platform/export/edm_platform/edm_platform.xpfm" platformUID="xilinx:::0.0(custom)" systemProject="edm_server_system" sysConfig="edm_platform" runtime="C/C++" cpu="standalone_domain" cpuInstance="ps7_cortexa9_0" os="standalone" mssSignature="3659e5f6c6813b6f406f702540322d57">
+  <configuration name="Debug" id="xilinx.gnu.armv7.exe.debug.862713000">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.armv7.exe.release.637288973">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="empty_application"/>
+</sdkproject:SdkProject>

@@ -1,0 +1,22 @@
+timestamp=[2026-04-19 19:58:06], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.277, duration_ms=277, data={}
+timestamp=[2026-04-19 19:58:25], mode=APP_CREATION, duration=0:00:05.248, duration_ms=5248, data={name=edm_server, project_type=sdk, os=standalone, processor=cortex-a9, runtime=C/C++, platform=edm_platform, application_type=application}
+timestamp=[2026-04-19 20:00:29], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.259, duration_ms=259, data={}
+timestamp=[2026-04-19 20:00:37], mode=PLATFORM_GENERATION, duration=0:00:06.716, duration_ms=6716, data={name=edm_platform}
+timestamp=[2026-04-19 20:00:39], mode=BUILD, duration=0:00:00.535, duration_ms=535, data={name=edm_server, configuration=Debug, clean_build=false}
+timestamp=[2026-04-19 20:01:19], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.256, duration_ms=256, data={}
+timestamp=[2026-04-19 20:01:26], mode=PLATFORM_GENERATION, duration=0:00:06.682, duration_ms=6682, data={name=edm_platform}
+timestamp=[2026-04-19 20:01:28], mode=BUILD, duration=0:00:00.484, duration_ms=484, data={name=edm_server, configuration=Debug, clean_build=false}
+timestamp=[2026-04-19 20:06:39], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.268, duration_ms=268, data={}
+timestamp=[2026-04-19 20:06:47], mode=PLATFORM_GENERATION, duration=0:00:06.696, duration_ms=6696, data={name=edm_platform}
+timestamp=[2026-04-19 20:06:48], mode=BUILD, duration=0:00:00.442, duration_ms=442, data={name=edm_server, configuration=Debug, clean_build=false}
+timestamp=[2026-04-19 20:17:34], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.253, duration_ms=253, data={}
+timestamp=[2026-04-19 20:17:42], mode=PLATFORM_GENERATION, duration=0:00:06.698, duration_ms=6698, data={name=edm_platform}
+timestamp=[2026-04-19 20:17:44], mode=BUILD, duration=0:00:00.486, duration_ms=486, data={name=edm_server, configuration=Debug, clean_build=false}
+timestamp=[2026-04-19 20:18:21], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.281, duration_ms=281, data={}
+timestamp=[2026-04-19 20:18:28], mode=PLATFORM_GENERATION, duration=0:00:06.699, duration_ms=6699, data={name=edm_platform}
+timestamp=[2026-04-19 20:18:30], mode=BUILD, duration=0:00:00.433, duration_ms=433, data={name=edm_server, configuration=Debug, clean_build=false}
+timestamp=[2026-04-19 20:19:32], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.276, duration_ms=276, data={}
+timestamp=[2026-04-19 20:19:39], mode=PLATFORM_GENERATION, duration=0:00:06.395, duration_ms=6395, data={name=edm_platform}
+timestamp=[2026-04-19 20:19:39], mode=BUILD, duration=0:00:00.228, duration_ms=228, data={name=edm_server, configuration=Debug, clean_build=true}
+timestamp=[2026-04-19 20:19:52], mode=PLATFORM_GENERATION, duration=0:00:12.648, duration_ms=12648, data={name=edm_platform}
+timestamp=[2026-04-19 20:19:54], mode=BUILD, duration=0:00:00.531, duration_ms=531, data={name=edm_server, configuration=Debug, clean_build=false}
